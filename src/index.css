@@ -1,0 +1,16 @@
+html,
+body,
+#root {
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+    padding-bottom: 75px;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
